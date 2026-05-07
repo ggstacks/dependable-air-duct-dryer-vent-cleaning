@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Dependable Air Duct & Dryer Vent Cleaning - Air Duct Cleaning News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest air duct cleaning news and tips from Dependable Air Duct & Dryer Vent Cleaning in Tampa, FL.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 07 May 2026 11:08:00 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@dependableairductdryerventcleaning.com (Dependable Air Duct & Dryer Vent Cleaning)</managingEditor>
+    <webMaster>info@dependableairductdryerventcleaning.com (Dependable Air Duct & Dryer Vent Cleaning)</webMaster>
+    
+  </channel>
+</rss>
